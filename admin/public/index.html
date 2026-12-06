@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Site admin · Wali Ur Rehman Ahmad</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314131c'/%3E%3Cpath d='M18 40l9-18 9 14 10-16' fill='none' stroke='%23a99cff' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Geist:wght@400..700&display=swap">
+<link rel="stylesheet" href="app.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+
+<!-- Login -->
+<main class="login" id="login" hidden>
+  <form class="login__card" id="loginForm">
+    <span class="brand"><span class="brand__mark">WRA</span> Site admin</span>
+    <h1>Sign in</h1>
+    <p class="muted">Edit the content of wali-ur-rehman-ahmad.vercel.app.</p>
+    <label for="password">Password</label>
+    <input type="password" id="password" autocomplete="current-password" required>
+    <p class="error" id="loginError" role="alert"></p>
+    <button class="btn btn--primary" type="submit">Sign in</button>
+  </form>
+</main>
+
+<!-- App -->
+<div class="app" id="app" hidden>
+  <header class="topbar">
+    <span class="brand"><span class="brand__mark">WRA</span> <span class="brand__text">Site admin</span></span>
+    <span class="mode" id="mode" hidden>Local test mode</span>
+    <div class="topbar__actions">
+      <a class="btn btn--ghost" id="viewSite" href="#" target="_blank" rel="noopener">View site ↗</a>
+      <button class="btn btn--ghost" type="button" id="logout">Sign out</button>
+    </div>
+  </header>
+
+  <nav class="sidebar" id="nav" aria-label="Sections"></nav>
+
+  <main class="main">
+    <div class="main__inner" id="panel"></div>
+  </main>
+
+  <footer class="savebar" id="savebar">
+    <p class="savebar__status" id="status" role="status" aria-live="polite">All changes saved.</p>
+    <input class="savebar__msg" id="saveMessage" type="text" maxlength="100" placeholder="What changed? (optional)" aria-label="Describe your change (optional)">
+    <button class="btn btn--ghost" type="button" id="discard" disabled>Discard</button>
+    <button class="btn btn--primary" type="button" id="save" disabled>Save &amp; publish</button>
+  </footer>
+</div>
+
+<div class="boot" id="boot">Loading…</div>
+</body>
+</html>
