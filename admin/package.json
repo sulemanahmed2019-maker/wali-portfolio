@@ -1,0 +1,6 @@
+{
+  "name": "wali-portfolio-admin",
+  "private": true,
+  "type": "module",
+  "description": "Content dashboard for Wali's portfolio. Hosted: its own Vercel project deployed from admin/. Local: node dev.mjs"
+}

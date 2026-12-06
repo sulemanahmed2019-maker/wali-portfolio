@@ -1,0 +1,201 @@
+{
+  "site": {
+    "name": "Wali Ur Rehman Ahmad",
+    "initials": "WRA",
+    "tagline": "Integration & Operations",
+    "url": "https://wali-ur-rehman-ahmad.vercel.app",
+    "email": "waliurrehmanahmad@gmail.com",
+    "location": "Rawalpindi, Pakistan",
+    "previewAlt": "Wali Ur Rehman Ahmad, integration and operations: data integration, process automation and KPI reporting"
+  },
+  "home": {
+    "metaDescription": "Customer Integration Consultant at NielsenIQ Brandbank and former Atlassian Implementation Expert: data integration, process automation and KPI reporting.",
+    "status": "Customer Integration Consultant at NielsenIQ Brandbank",
+    "headline": ["Connecting systems", "so every record", "arrives"],
+    "highlight": "clean.",
+    "role": "Integration & Operations · Process Automation · KPI Reporting",
+    "intro": "I'm Wali, an integration consultant who designs the data flows between customers, suppliers and enterprise systems. Before that, I configured and automated Jira and the wider Atlassian stack for teams that needed their processes to scale.",
+    "primaryButton": "See my experience",
+    "sync": {
+      "file": "integration-sync.log",
+      "steps": [
+        { "stage": "analyse", "task": "customer requirements" },
+        { "stage": "map", "task": "xml & product data" },
+        { "stage": "validate", "task": "transformations" },
+        { "stage": "automate", "task": "jira & scriptrunner" },
+        { "stage": "reconcile", "task": "kpi reporting" },
+        { "stage": "resolve", "task": "root cause, not symptoms" }
+      ]
+    },
+    "tools": ["Jira Software", "Jira Service Management", "Confluence", "ScriptRunner", "Groovy", "Automation for Jira", "Tempo", "REST APIs", "Webhooks", "XML", "Python", "Agile / Scrum"],
+    "glance": {
+      "title": "Process work, by the numbers.",
+      "intro": "From Atlassian implementation to enterprise data integration, owning the processes, not just reporting on them.",
+      "stats": [
+        { "value": 2, "unit": "yrs", "label": "Professional experience since November 2024" },
+        { "value": 2, "unit": "", "label": "Companies: Abacus Global and NielsenIQ Brandbank" },
+        { "value": 5, "unit": "", "label": "Atlassian tools: Jira, JSM, Confluence, ScriptRunner, Tempo" },
+        { "value": 2, "unit": "", "label": "Jira environments run: Cloud and Data Center" }
+      ]
+    },
+    "services": {
+      "title": "Three ways I keep operations moving.",
+      "items": [
+        { "title": "Data integration", "body": "I design data mapping, transformation and validation logic that connects customer environments to enterprise systems, with XML integrations, product data and REST APIs.", "tags": ["Data mapping", "XML", "REST APIs"] },
+        { "title": "Process automation", "body": "I turn manual, recurring work into automation: Automation for Jira rules, ScriptRunner Groovy scripts, and workflows built to scale and stay governed.", "tags": ["Automation for Jira", "ScriptRunner", "Groovy"] },
+        { "title": "Reporting & analysis", "body": "I own recurring status and KPI reporting, reconcile data across systems, and trace discrepancies back to their root cause. Then I explain them clearly to technical and business audiences.", "tags": ["KPI tracking", "Root cause", "BRDs"] }
+      ]
+    },
+    "now": {
+      "label": "Currently · since June 2026",
+      "title": "Customer Integration Consultant at NielsenIQ Brandbank",
+      "body": "I design, implement and support the data integrations that let customers, suppliers and enterprise systems exchange product information accurately, from first requirements through deployment and ongoing support."
+    },
+    "cta": {
+      "title": "Need someone who fixes the root cause, not the symptom?",
+      "body": "I'm open to conversations about integration, operations and automation roles. Send a message and I'll get back to you.",
+      "button": "Get in touch"
+    }
+  },
+  "about": {
+    "metaDescription": "Experience and background of Wali Ur Rehman Ahmad: data integration at NielsenIQ Brandbank and Atlassian implementation at Abacus Global.",
+    "eyebrow": "About & experience",
+    "title": { "before": "Owning processes from", "highlight": "requirements", "after": "to automation." },
+    "intro": "I'm an operations-minded technical professional. I don't just report on recurring business processes; I build the automation and workflows that make them scale.",
+    "summary": [
+      "I translate ambiguous stakeholder requirements into structured, defensible solutions, and I partner directly with business and technical leaders to keep tracked metrics accurate under scrutiny.",
+      "I'm comfortable working across systems and data sources to diagnose root causes rather than recurring symptoms. I communicate what I find clearly to both technical and non-technical audiences."
+    ],
+    "facts": [
+      { "label": "Role", "value": "Customer Integration Consultant" },
+      { "label": "Currently", "value": "NielsenIQ Brandbank" },
+      { "label": "Previously", "value": "Atlassian Implementation Expert, Abacus Global" },
+      { "label": "Focus", "value": "Data integration, process automation, KPI reporting" },
+      { "label": "Education", "value": "BS Software Engineering, CUST" },
+      { "label": "Languages", "value": "English (fluent), Urdu" }
+    ],
+    "process": {
+      "title": "My integration loop, step by step.",
+      "intro": "Every integration I deliver moves through the same cycle, from the first conversation to ongoing support.",
+      "steps": [
+        { "title": "Understand", "body": "Gather customer and business requirements, and turn ambiguity into a clear spec." },
+        { "title": "Analyse", "body": "Study the data structures and formats on both sides of the integration." },
+        { "title": "Map", "body": "Design the mapping, transformation and validation logic." },
+        { "title": "Validate", "body": "Check outputs against business and industry standards before go-live." },
+        { "title": "Deploy", "body": "Onboard the customer or data source and coordinate the teams involved." },
+        { "title": "Improve", "body": "Monitor performance, fix issues at the root, and automate the manual work." }
+      ]
+    },
+    "experience": [
+      {
+        "role": "Customer Integration Consultant",
+        "company": "NielsenIQ Brandbank",
+        "dates": "June 2026 – Present",
+        "points": [
+          "Design, implement and support **data integration solutions** that let customers, suppliers and enterprise systems exchange information seamlessly.",
+          "Analyse customer requirements and complex data structures, and translate them into **customised integration workflows** that are accurate, efficient and scalable.",
+          "Design and implement **data mapping, transformation and validation logic** across multiple platforms and formats, including XML integrations and product data.",
+          "Investigate and resolve **integration, data quality and production issues**, coordinating engineering, data and business teams to fix problems at the source instead of patching them repeatedly.",
+          "Own **recurring status and integration reporting** for enterprise accounts, reconciling data across systems and surfacing the root cause behind discrepancies.",
+          "Develop and maintain customer-specific data processing enhancements and patches, and validate system outputs against business and industry standards.",
+          "Support **end-to-end onboarding** of new customers and data sources, and target manual reconciliation work for automation.",
+          "Monitor integration performance, recommend process improvements, and provide technical consultation to customers, project managers, developers and support teams throughout the project lifecycle."
+        ]
+      },
+      {
+        "role": "Atlassian Implementation Expert",
+        "company": "Abacus Global",
+        "dates": "November 2024 – May 2026",
+        "points": [
+          "Configured and administered **Jira Software** projects (Scrum and Kanban): workflows, boards, issue types, custom fields, schemes and permission structures.",
+          "Designed and managed **Jira Service Management** portals, including request types, SLAs, queues, customer permissions and knowledge base integration.",
+          "Implemented advanced automation with **Automation for Jira** to streamline business processes and reduce manual workload.",
+          "Developed and maintained custom **Groovy scripts in ScriptRunner**: listeners, scripted fields, workflow conditions and validators.",
+          "Administered and optimised **Tempo Timesheets**, including time tracking configuration, reporting, account setup and Jira workflow integration.",
+          "Set up, configured and administered **Jira Cloud and Data Center** environments, including migrations and system optimisation.",
+          "Designed scalable, governance-aligned workflow architectures, and configured permission schemes, security levels and role-based access control.",
+          "Integrated Jira with Confluence, CI/CD pipelines and third-party enterprise tools, and monitored performance to remove bottlenecks.",
+          "Kept configuration **audit-ready** through documentation, change tracking and governance, and ran user support and training sessions to drive adoption."
+        ]
+      },
+      {
+        "role": "Automated Testing & Grading System",
+        "company": "Academic project",
+        "dates": "September 2023 – June 2024",
+        "points": [
+          "Led development of an **automated testing and grading system using Python and NLP**, building the validation logic and pipeline end to end rather than working from a pre-built spec.",
+          "Designed test scenarios and the validation strategy under **Agile sprint planning**, iterating based on results."
+        ]
+      }
+    ],
+    "education": { "degree": "BS Software Engineering", "school": "Capital University of Science and Technology (CUST)", "dates": "2020 – 2024" },
+    "cta": {
+      "title": "See the full toolbox.",
+      "body": "The integration, automation, reporting and Atlassian skills behind the work above.",
+      "button": "Skills & tools"
+    }
+  },
+  "skills": {
+    "metaDescription": "Data integration, process automation, Atlassian administration and reporting skills of Wali Ur Rehman Ahmad.",
+    "eyebrow": "Skills & tools",
+    "title": { "before": "A toolbox for keeping data and processes", "highlight": "in sync.", "after": "" },
+    "intro": "Integration and automation at the core, backed by reporting, analysis and deep Atlassian administration. Filter by area to see what each one covers.",
+    "areas": ["Integration", "Automation", "Atlassian", "Analysis", "Ways of working"],
+    "groups": [
+      {
+        "title": "Data integration", "badge": "core", "areas": ["Integration"], "wide": true,
+        "intro": "Where most of my work happens now: getting data from one system to another, correctly.",
+        "grid": ["Data mapping", "Data transformation", "Validation logic", "XML integrations", "Product data management", "REST APIs", "Webhooks", "Customer onboarding", "Production issue resolution"],
+        "checklist": [], "tags": []
+      },
+      {
+        "title": "Data quality", "badge": "integrity", "areas": ["Integration", "Analysis"], "wide": false,
+        "intro": "", "grid": [],
+        "checklist": ["Validating outputs against business and industry standards", "Reconciling data across systems", "Root cause analysis of discrepancies", "Customer-specific enhancements and patches"],
+        "tags": []
+      },
+      {
+        "title": "Process & workflow automation", "badge": "Groovy", "areas": ["Automation", "Atlassian"], "wide": true,
+        "intro": "Taking recurring manual work off people’s plates, and keeping it maintainable.", "grid": [],
+        "checklist": ["Automation for Jira rules for business processes", "ScriptRunner listeners, scripted fields, conditions and validators", "Scripted pipelines", "Scalable, governance-aligned workflow architecture", "Integrating Jira with CI/CD pipelines and enterprise tools"],
+        "tags": ["Automation for Jira", "ScriptRunner", "Groovy", "Python"]
+      },
+      {
+        "title": "Atlassian administration", "badge": "Cloud & DC", "areas": ["Atlassian"], "wide": false,
+        "intro": "", "grid": [],
+        "checklist": ["Jira Software (Scrum and Kanban)", "Jira Service Management: portals, SLAs, queues", "Tempo Timesheets", "Confluence integration", "Permission schemes, security levels, role-based access", "Migrations and performance tuning"],
+        "tags": []
+      },
+      {
+        "title": "Reporting & KPIs", "badge": "accuracy", "areas": ["Analysis"], "wide": false,
+        "intro": "", "grid": [],
+        "checklist": ["Recurring status and integration reporting", "KPI and metric tracking that holds up under scrutiny", "Executive-level updates"],
+        "tags": []
+      },
+      {
+        "title": "Business analysis", "badge": "requirements", "areas": ["Analysis", "Ways of working"], "wide": false,
+        "intro": "", "grid": [],
+        "checklist": ["Requirements gathering", "BRDs and technical specifications", "Turning ambiguous asks into defensible solutions"],
+        "tags": []
+      },
+      {
+        "title": "Ways of working", "badge": "daily", "areas": ["Ways of working"], "wide": false,
+        "intro": "How I keep teams aligned and changes traceable.", "grid": [], "checklist": [],
+        "tags": ["Agile delivery", "Cross-functional coordination", "Stakeholder communication", "Audit-ready documentation", "Configuration governance", "User training"]
+      }
+    ],
+    "cta": {
+      "title": "Like what you see?",
+      "body": "I'm happy to talk about integration work, Jira and Atlassian setups, or automating your team's processes.",
+      "button": "Contact me"
+    }
+  },
+  "contact": {
+    "metaDescription": "Get in touch with Wali Ur Rehman Ahmad about integration, operations and automation work.",
+    "eyebrow": "Contact",
+    "title": { "before": "Let's", "highlight": "integrate.", "after": "" },
+    "intro": "Have a role, an integration problem, or a process that should run itself? Reach out however suits you best.",
+    "formTitle": "Send a message",
+    "formIntro": "Every field is validated before it's sent, the same as any good integration."
+  }
+}

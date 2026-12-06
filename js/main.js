@@ -259,7 +259,7 @@
   /* ---------- Contact: form with assertion-style validation ---------- */
   const form = $('#contactForm');
   if (form) {
-    const CONTACT_EMAIL = 'waliurrehmanahmad@gmail.com';
+    const CONTACT_EMAIL = form.dataset.email || 'waliurrehmanahmad@gmail.com';
     const statusEl = $('#formStatus');
     const rules = {
       name: (v) => v.trim().length >= 2 ? [true, 'name: mapped ✓'] : [false, 'name: missing required field. Please enter your name'],
